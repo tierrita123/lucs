@@ -1,0 +1,251 @@
+/* ------------------------------------------------------------
+   ESTILO GENERAL – PALETA VERDE KAWAII TIERRA
+-------------------------------------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #FFF7E8, #FDE2E4);
+  font-family: "Poppins", sans-serif;
+  color: #4a4a4a;
+  overflow-x: hidden;
+}
+
+/* ------------------------------------------------------------
+   HEADER – MENÚ PRINCIPAL
+-------------------------------------------------------------*/
+.header-kawaii {
+  background: #A8D5BA;            /* verde pastel */
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #7CB342;
+}
+
+.header-kawaii h1 {
+  color: #3A604A;
+  font-size: 1.9rem;
+  font-weight: 700;
+  text-shadow: 1px 1px #ffffff;
+}
+
+.header-kawaii nav a {
+  color: #3a3a3a;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.header-kawaii nav a:hover {
+  color: #6A994E;
+}
+
+.header-kawaii nav .active {
+  color: #6A994E;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------
+   CARRUSEL PERSONALIZADO
+-------------------------------------------------------------*/
+.carrusel-container {
+  position: relative;
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.carrusel {
+  display: flex;
+  width: 400%;
+}
+
+.slide img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+}
+
+.carrusel-container .btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.6);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ------------------------------------------------------------
+   SECCIONES GENERALES
+-------------------------------------------------------------*/
+.titulo-seccion {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 2rem;
+  color: #3A604A;
+  text-shadow: 1px 1px #fff;
+}
+
+.texto-intro {
+  text-align: center;
+  width: 70%;
+  margin: 0 auto 25px;
+  font-size: 1.1rem;
+}
+
+/* ------------------------------------------------------------
+   TARJETAS KAWAII (Productos, platos, info)
+-------------------------------------------------------------*/
+.card-kawaii {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  border: 2px solid #A8D5BA;
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.card-kawaii:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 15px rgba(0,0,0,0.12);
+}
+
+/* ------------------------------------------------------------
+   BOTONES KAWAII
+-------------------------------------------------------------*/
+.btn-kawaii {
+  background: #A8D5BA;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  color: #3a3a3a;
+  transition: 0.3s ease;
+}
+
+.btn-kawaii:hover {
+  background: #7CB342;
+  color: white;
+}
+
+/* ------------------------------------------------------------
+   FORMULARIOS (Contacto y Reservas)
+-------------------------------------------------------------*/
+.form-kawaii {
+  width: 70%;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: #ffffffbb;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border: 2px solid #A8D5BA;
+}
+
+.input-kawaii {
+  border: 2px solid #A8D5BA !important;
+  border-radius: 12px !important;
+}
+
+.input-kawaii:focus {
+  border-color: #7CB342 !important;
+  box-shadow: 0 0 8px rgba(124,179,66,0.4) !important;
+}
+
+/* ------------------------------------------------------------
+   GRID DE CONTACTO
+-------------------------------------------------------------*/
+.contacto-grid {
+  width: 85%;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.contact-card {
+  background: #ffffff;
+  border: 2px solid #A8D5BA;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.contact-card:hover {
+  transform: scale(1.05);
+}
+
+.icono-contacto {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+/* ------------------------------------------------------------
+   SECCIÓN MENÚ (platos)
+-------------------------------------------------------------*/
+.menu-grid {
+  width: 90%;
+  margin: 40px auto;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.menu-card img {
+  width: 100%;
+  border-radius: 20px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ------------------------------------------------------------
+   CARRITO DE COMPRAS
+-------------------------------------------------------------*/
+.carrito-contenedor {
+  width: 85%;
+  margin: 40px auto;
+  background: #ffffffdd;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #A8D5BA;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.carrito-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed #A8D5BA;
+}
+
+.carrito-item:last-child {
+  border-bottom: none;
+}
+
+/* ------------------------------------------------------------
+   FOOTER
+-------------------------------------------------------------*/
+.footer-kawaii {
+  background: #A8D5BA;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  color: #3a3a3a;
+  font-weight: 600;
+  border-top: 3px solid #7CB342;
+}

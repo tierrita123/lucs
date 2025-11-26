@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito – VerdeVivo</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f4f9f4;
+            font-family: "Poppins", sans-serif;
+            color: #4c4c4c;
+        }
+
+        .navbar {
+            background-color: #c9e4c5;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .cart-container {
+            margin-top: 50px;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        table {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: #a7d7a2;
+            color: white;
+        }
+
+        tbody tr {
+            background: #f7fcf7;
+        }
+
+        tbody tr:hover {
+            background: #e9f5e7;
+        }
+
+        .btn-remove {
+            background: #e57373;
+            color: white;
+            border-radius: 50px;
+        }
+
+        .btn-remove:hover {
+            background: #d85a5a;
+            color: white;
+        }
+
+        .btn-clear {
+            background: #ffc68a;
+            color: #5a3900;
+            border-radius: 10px;
+        }
+
+        .btn-clear:hover {
+            background: #e8b27a;
+        }
+
+        .btn-buy {
+            background: #74c686;
+            color: white;
+            border-radius: 10px;
+        }
+
+        .btn-buy:hover {
+            background: #5ba76d;
+            color: white;
+        }
+
+        footer {
+            background: #d8e8d4;
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 60px;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .empty-message {
+            font-size: 1.3rem;
+            text-align: center;
+            margin-top: 40px;
+            color: #7fa57a;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg px-4">
+    <a class="navbar-brand" href="index.html">🌱 VerdeVivo</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="carrito.html"><i class="bi bi-cart3"></i></a></li>
+        </ul>
+    </div>
+</nav>
+
+
+<!-- CONTENEDOR DEL CARRITO -->
+<div class="container">
+    <div class="cart-container">
+
+        <h2 class="text-center mb-4">🛒 Tu Carrito Verde</h2>
+
+        <div id="carrito-vacio" class="empty-message" style="display: none;">
+            Tu carrito está vacío 🍃<br>
+            ¡Agrega algo delicioso desde nuestro <a href="menu.html">menú</a>!
+        </div>
+
+        <div id="carrito-contenido">
+            <table class="table table-bordered text-center align-middle">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio (Bs.)</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-carrito"></tbody>
+            </table>
+
+            <div class="d-flex justify-content-between mt-4">
+                <button class="btn btn-clear" onclick="vaciarCarrito()">Vaciar carrito</button>
+
+                <h4>Total: <span id="total" class="text-success fw-bold">0</span> Bs.</h4>
+
+                <button class="btn btn-buy" onclick="confirmarCompra()">Confirmar compra</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- MODAL DE COMPRA -->
+<div class="modal fade" id="modalCompra" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <h3 class="text-success">¡Compra realizada con éxito! 🌿</h3>
+      <p>Gracias por elegir VerdeVivo 💚</p>
+      <button class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>🌱 VerdeVivo – Restaurante Vegano © 2025</p>
+    <p>Sabores naturales que enamoran 🍃</p>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Tu archivo de carrito -->
+<script src="carrito.js"></script>
+
+</body>
+</html>

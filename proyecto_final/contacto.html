@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto – VerdeVivo</title>
+
+    <!-- BOOTSTRAP -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header-kawaii">
+    <h1>VerdeVivo</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="sobre.html">Sobre Nosotros</a>
+        <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+</header>
+
+<!-- SECCIÓN DE CONTACTO -->
+<section class="contacto-section">
+
+    <h2 class="titulo-seccion">🌿 ¡Queremos escucharte! 🌿</h2>
+    <p class="texto-intro">
+        En VerdeVivo valoramos tu opinión. Escríbenos si tienes dudas, consultas,
+        o si deseas realizar sugerencias para mejorar tu experiencia vegana 🍃.
+    </p>
+
+    <!-- TARJETAS DE CONTACTO -->
+    <div class="contacto-grid">
+
+        <!-- TARJETA EMAIL -->
+        <div class="contact-card">
+            <div class="icon-circle">
+                <img src="img/ico-mail.png" class="icono-contacto" alt="email">
+            </div>
+            <h3>Email</h3>
+            <p class="texto-contacto">verdevivorestaurante@gmail.com</p>
+        </div>
+
+        <!-- TARJETA TELÉFONO -->
+        <div class="contact-card">
+            <div class="icon-circle">
+                <img src="img/ico-phone.png" class="icono-contacto" alt="phone">
+            </div>
+            <h3>Teléfono</h3>
+            <p class="texto-contacto">+591 78945612</p>
+        </div>
+
+        <!-- TARJETA DIRECCIÓN -->
+        <div class="contact-card">
+            <div class="icon-circle">
+                <img src="img/ico-ubicacion.png" class="icono-contacto" alt="ubicación">
+            </div>
+            <h3>Dirección</h3>
+            <p class="texto-contacto">Calle Jardines Verdes #123, La Paz – Bolivia</p>
+        </div>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <h3 class="subtitulo-form mt-5">🌸 Envíanos un Mensaje 🌸</h3>
+
+    <form class="form-kawaii" id="formContacto">
+
+        <div class="mb-3">
+            <label>Nombre</label>
+            <input type="text" id="nombre" class="form-control input-kawaii" placeholder="Ingresa tu nombre">
+        </div>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input type="email" id="email" class="form-control input-kawaii" placeholder="tu@email.com">
+        </div>
+
+        <div class="mb-3">
+            <label>Mensaje</label>
+            <textarea id="mensaje" class="form-control input-kawaii" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-kawaii">
+            🌱 Enviar Mensaje
+        </button>
+
+        <p class="mensaje-exito" id="mensajeExito" style="display:none;">
+            💚 ¡Gracias por escribirnos! Te responderemos pronto.
+        </p>
+    </form>
+
+    <!-- MAPA (DECORATIVO, NO BACKEND) -->
+    <h3 class="subtitulo-form mt-5">📍 Encuéntranos</h3>
+
+    <div class="mapa-container">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3831.69274808104!2d-68.119293!3d-16.500767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915eda8ce3d0bf65%3A0xccfcf04f0d321215!2sLa%20Paz!5e0!3m2!1ses-419!2sbo!4v1699999999999"
+            width="100%" height="320" style="border:0; border-radius:20px;"
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-kawaii">
+    <p>© 2025 VerdeVivo – Restaurante Vegano 🌿</p>
+</footer>
+
+<!-- JS PARA FORMULARIO -->
+<script>
+    document.getElementById("formContacto").addEventListener("submit", function(e){
+        e.preventDefault();
+
+        let nombre = document.getElementById("nombre").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let mensaje = document.getElementById("mensaje").value.trim();
+        let exito = document.getElementById("mensajeExito");
+
+        if(nombre === "" || email === "" || mensaje === ""){
+            alert("Por favor completa todos los campos 🌱");
+            return;
+        }
+
+        exito.style.display = "block";
+
+        // Reiniciar campos
+        document.getElementById("formContacto").reset();
+    });
+</script>
+
+</body>
+</html>

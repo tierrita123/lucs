@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú – VerdeVivo</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f4f9f4;
+            font-family: "Poppins", sans-serif;
+            color: #4c4c4c;
+        }
+
+        .navbar {
+            background-color: #c9e4c5;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .menu-title {
+            text-align: center;
+            margin-top: 40px;
+            color: #4f6f52;
+            font-weight: 700;
+        }
+
+        .food-card {
+            border-radius: 20px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+        .food-card:hover {
+            transform: scale(1.03);
+        }
+        .food-card img {
+            width: 100%;
+            height: 190px;
+            overflow: hidden;
+        }
+
+        .category-title {
+            margin-top: 50px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            font-size: 1.6rem;
+            color: #7a9f78;
+        }
+
+        .btn-cart {
+            background-color: #86c38d;
+            color: white;
+            border-radius: 25px;
+        }
+        .btn-cart:hover {
+            background-color: #6fa975;
+            color: white;
+        }
+
+        footer {
+            background: #d8e8d4;
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 60px;
+            border-radius: 20px 20px 0 0;
+        }
+    </style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg px-4">
+    <a class="navbar-brand" href="index.html">🌱 VerdeVivo</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="carrito.html"><i class="bi bi-cart3"></i></a></li>
+        </ul>
+    </div>
+</nav>
+<h1 class="menu-title">Nuestro Menú Vegano 🍃</h1>
+<!-- SECCIÓN: ENTRADAS -->
+<div class="container">
+    <h2 class="category-title">🥗 Entradas</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/entrada1.jpg" alt="">
+                <div class="p-3">
+                    <h5>Ensalada dietética</h5>
+                    <p>Mix de verduras frescas con aderezo vegano suave.</p>
+                    <p class="fw-bold">Bs. 25</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Ensalada Kawaii', 25)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/entrada2.jpg" alt="">
+                <div class="p-3">
+                    <h5>Rollitos Primavera Veganos</h5>
+                    <p>Crujientes y llenos de sabor.</p>
+                    <p class="fw-bold">Bs. 20</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Rollitos Primavera', 20)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/entrada3.jpg" alt="">
+                <div class="p-3">
+                    <h5>Vitel Toné Vegano</h5>
+                    <p>Churrascos de seitán.</p>
+                    <p class="fw-bold">Bs. 28</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Rollitos Primavera', 20)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/entrada4.jpg" alt="">
+                <div class="p-3">
+                    <h5>Bruschetta vegana</h5>
+                    <p>Panes baguete con champiñones y seitán.</p>
+                    <p class="fw-bold">Bs. 25</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Bruschetta vegana', 25)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/entrada5.jpg" alt="">
+                <div class="p-3">
+                    <h5>Tomates rellenos</h5>
+                    <p>Tomates con garbanzos cocidos.</p>
+                    <p class="fw-bold">Bs. 20</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Tomates cocidos', 20)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/entrada6.jpg" alt="">
+                <div class="p-3">
+                    <h5>Canapés Vegano</h5>
+                    <p>Garbanzos cocidos con queso crema vegano.</p>
+                    <p class="fw-bold">Bs. 32</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Canapés Vegano', 32)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- PLATOS FUERTES -->
+    <h2 class="category-title">🍛 Platos principales</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato1.jpg" alt="">
+                <div class="p-3">
+                    <h5>Bowl Energético</h5>
+                    <p>Quinoa, tofu, palta, verduras y salsa casera.</p>
+                    <p class="fw-bold">Bs. 40</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Bowl Energético', 40)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/Hamburguesa vegana.jpg" alt="">
+                <div class="p-3">
+                    <h5>Hamburguesa Vegana</h5>
+                    <p>Medallón de lentejas, verduras y pan artesanal.</p>
+                    <p class="fw-bold">Bs. 38</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Hamburguesa Vegana', 38)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/ensalada.jpg" alt="">
+                <div class="p-3">
+                    <h5>Ensalada Kawaii</h5>
+                    <p>Colores pastel, ingredientes frescos y sabor increíble.</p>
+                    <p class="fw-bold">Bs. 32</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Ensalada Kawaii', 32)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato4.jpg" alt="">
+                <div class="p-3">
+                    <h5>Börek relleno de tofu</h5>
+                    <p>Comida fermentad con espinacas salteadas</p>
+                    <p class="fw-bold">Bs. 42</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Borek', 42)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato5.jpg" alt="">
+                <div class="p-3">
+                    <h5>Onigiris con nori crujiente</h5>
+                    <p>Arroz coreano con esparragos.</p>
+                    <p class="fw-bold">Bs. 56</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Onigiri', 56)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato6.jpg" alt="">
+                <div class="p-3">
+                    <h5>Albondigas Veganas</h5>
+                    <p>Sabor altamente nutritivos</p>
+                    <p class="fw-bold">Bs. 35</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('albondiga', 35)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato7.jpg" alt="">
+                <div class="p-3">
+                    <h5>Tikka Masala</h5>
+                    <p>Tofu fermentado de Taifun</p>
+                    <p class="fw-bold">Bs. 29</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Tikka', 29)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato8.jpg" alt="">
+                <div class="p-3">
+                    <h5>Sopa Ramnen con Tofu crujiente</h5>
+                    <p>Aceita de colza suave</p>
+                    <p class="fw-bold">Bs. 37</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Sopa Ramnen', 37)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/plato9.jpg" alt="">
+                <div class="p-3">
+                    <h5>Curry de calabaza</h5>
+                    <p>Calabza indio con especias y salsa de coco</p>
+                    <p class="fw-bold">Bs. 43</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Curry', 43)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- POSTRES -->
+    <h2 class="category-title">🍰 Postres</h2>
+
+    <div class="row g-4">
+        
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/postre1.jpg" alt="">
+                <div class="p-3">
+                    <h5>Postre de Chocolate</h5>
+                    <p>Hecho con cacao amargo y esencia de vainilla sin lácteos.</p>
+                    <p class="fw-bold">Bs. 20</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Postre', 20)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/postre2.jpg" alt="">
+                <div class="p-3">
+                    <h5>Mousse de Chocolate Vegano</h5>
+                    <p>Delicioso y cremoso, sin ingredientes animales.</p>
+                    <p class="fw-bold">Bs. 28</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Mousse de Chocolate Vegano', 28)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+         <div class="col-md-4">
+            <div class="food-card">
+                <img src="https://i.ibb.co/1fQVjnGw/Combina-el-intenso-chocolate-con-el-fresco-de-los-frutos-rojos-en-este-tiramis-mimo.jpg">
+                <div class="p-3">
+                    <h5>Frutos rojos y chocolate vegano</h5>
+                    <p>Delicioso y cremoso,con cerezas y almendras sin ingredientes animales.</p>
+                    <p class="fw-bold">Bs. 25</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Fruto', 25)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- BEBIDAS -->
+    <h2 class="category-title">🍹 Bebidas</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="food-card">
+                <img src="img/bebida1.jpg" alt="">
+                <div class="p-3">
+                    <h5>Limonada Herbal</h5>
+                    <p>Fresca, natural y perfecta para el verano.</p>
+                    <p class="fw-bold">Bs. 15</p>
+                    <button class="btn btn-cart w-100"
+                            onclick="agregarAlCarrito('Limonada Herbal', 15)">
+                        Agregar al carrito 🛒
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- FOOTER -->
+<footer>
+    <p>🌱 VerdeVivo – Restaurante Vegano © 2025</p>
+    <p>Sabores naturales que enamoran 🍃</p>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Tu script de carrito -->
+<script src="carrito.js"></script>
+
+</body>
+</html>
